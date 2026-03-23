@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        No default record is created on install to avoid NOT NULL violations
+        on odoo_password. Create your configuration manually via:
+        MCP Server > Configuration > New
+    -->
+</odoo>
